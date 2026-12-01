@@ -2,6 +2,10 @@
 
 An Excel-based financial modeling and valuation project for The Hershey Company (NYSE: HSY), using FY2023–FY2025 historical financial data and a five-year forecast for FY2026–FY2030. The project compares discounted cash flow (DCF) and public-company multiples, and evaluates the sensitivity of estimated equity value to operating and discount-rate assumptions.
 
+## Valuation Summary
+
+![Valuation Summary](valuation_summary.png)
+
 **Reference date:** December 31, 2025 (retrospective analysis using FY2025 reports published subsequently).
 
 ## Workbook
