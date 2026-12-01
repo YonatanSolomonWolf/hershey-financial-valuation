@@ -10,7 +10,7 @@ An Excel-based financial modeling and valuation project for The Hershey Company 
 
 ## Workbook
 
-[Download the Excel valuation model](Hershey_Company_Valuation.xlsx)
+[Download the Excel valuation model](Hershey_Company_Valuation..xlsx)
 
 ## Key results
 
